@@ -28,14 +28,27 @@ public class Main {
             //Print the 2nd request to the user.
 
                 System.out.println("Please enter your second number into the terminal.");
+
+                //create vars for calculation
             int numberTwo = userInput.nextInt();
             int sum = numberOne + numberTwo;
+            int diff = numberOne - numberTwo;
+            int div = numberOne / numberTwo;
+            int mult = numberOne * numberTwo;
 
          //Print 1st and 2nd number as well as the sum of the two numbers.
 
-             System.out.println("1st Number: " + numberOne);
-             System.out.println("2nd Number: " + numberTwo);
-             System.out.println("Sum of the two numbers: " + sum);
+                 System.out.println("1st Number: " + numberOne);
+                 System.out.println();
+                 System.out.println("2nd Number: " + numberTwo);
+                 System.out.println();
+                 System.out.println("Sum of the two numbers: " + sum);
+                 System.out.println();
+                 System.out.println("difference of the two given numbers: " + diff);
+                 System.out.println();
+                 System.out.println("multiplication of the two given numbers: " + mult);
+                 System.out.println();
+                 System.out.println("division of the two given numbers: " + div);
 
              //close the scanner object
                 userInput.close();

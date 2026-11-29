@@ -23,18 +23,18 @@ public class Main {
 
          //request user input for calculations
 
-            int numberOne = userInput.nextInt();
+            double numberOne = userInput.nextInt();
 
             //Print the 2nd request to the user.
 
                 System.out.println("Please enter your second number into the terminal.");
 
                 //create vars for calculation
-            int numberTwo = userInput.nextInt();
-            int sum = numberOne + numberTwo;
-            int diff = numberOne - numberTwo;
-            int div = numberOne / numberTwo;
-            int mult = numberOne * numberTwo;
+            double numberTwo = userInput.nextInt();
+            double sum = numberOne + numberTwo;
+            double diff = numberOne - numberTwo;
+            double div = numberOne / numberTwo;
+            double mult = numberOne * numberTwo;
 
          //Print 1st and 2nd number as well as the sum of the two numbers.
 
